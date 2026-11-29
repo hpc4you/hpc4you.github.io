@@ -5,6 +5,8 @@ Based on the original v3, this is further simplified:
 - No need to set hostname anymore.
 - Allow user to change ClusterName. 
 
+![demo](hpc4you_toolkit-v2026_quick-start.gif)
+
 ## hpc4you_toolkit v3
 It is the `v2 + the Web Interfaces`. The Web Interface are for:
 - User/Group Portal, powered by OpenLDAP, --> for HPC Administrator
