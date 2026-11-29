@@ -1,3 +1,10 @@
+## hpc4you_toolkit v2026.x
+Based on the original v3, this is further simplified:
+- Works for single machine (workstation) or multi machine,
+- Workstation can expanded into cluster/HPC mode if new machine comes in.
+- No need to set hostname anymore.
+- Allow user to change ClusterName. 
+
 ## hpc4you_toolkit v3
 It is the `v2 + the Web Interfaces`. The Web Interface are for:
 - User/Group Portal, powered by OpenLDAP, --> for HPC Administrator
